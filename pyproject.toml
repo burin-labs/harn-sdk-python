@@ -18,7 +18,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-  "datamodel-code-generator==0.96.0",
+  "datamodel-code-generator==0.100.0",
   "fastapi>=0.141.1,<1.0.0",
   "jsonschema>=4.26.0,<5.0.0",
   "pyyaml>=6.0.3,<7.0.0",
