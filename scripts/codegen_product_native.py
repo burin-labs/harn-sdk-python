@@ -27,9 +27,10 @@ from harn.bindings import ApplicationFailure, BindingError, parse_wire_json
 
 
 def _current(pid: int):
+    # A process that exits between open and read surfaces as ESRCH, not ENOENT.
     try:
         return Path(f"/proc/{pid}/stat").read_text().rsplit(")", 1)[1].split()
-    except FileNotFoundError:
+    except (FileNotFoundError, ProcessLookupError):
         return None
 
 
