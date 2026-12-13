@@ -69,7 +69,7 @@ jobs:
 
       - name: Install code generation runtime
         id: codegen-runtime
-        uses: burin-labs/harn/.github/actions/setup-harn@fb7275fa91979fd332edfcc7fdd5e70ce3026c2d
+        uses: burin-labs/harn/.github/actions/setup-harn@f265f94b2a9218fd627069a0b6d6af570446da67
         with:
           version-file: .harn-version
 
